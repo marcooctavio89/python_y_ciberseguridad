@@ -1,0 +1,17 @@
+# Winlogbeat: envía eventos de seguridad de Windows a Elasticsearch.
+winlogbeat.event_logs:
+  - name: Security
+    event_id: 4624, 4625, 4634, 4672, 4720, 4728, 4732, 4740
+  - name: Microsoft-Windows-Sysmon/Operational
+  - name: System
+    level: critical, error, warning
+
+output.elasticsearch:
+  hosts: ["https://elk.empresa.local:9200"]
+  username: "winlogbeat_writer"
+  password: "${WLB_PASSWORD}"          # en el keystore: winlogbeat keystore add WLB_PASSWORD
+  ssl.certificate_authorities: ["C:/ProgramData/winlogbeat/http_ca.crt"]
+
+setup.kibana:
+  host: "https://elk.empresa.local:5601"
+  ssl.certificate_authorities: ["C:/ProgramData/winlogbeat/http_ca.crt"]

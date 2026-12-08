@@ -1,0 +1,75 @@
+Dec  8 03:10:03 srv-ubuntu sshd[3471]: Accepted publickey for marco from 192.168.1.20 port 51022 ssh2: ED25519 SHA256:abc
+Dec  8 03:10:07 srv-ubuntu CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 03:10:08 srv-ubuntu sshd[2186]: Failed password for root from 203.0.113.45 port 40000 ssh2
+Dec  8 03:10:09 srv-ubuntu sshd[6991]: Failed password for root from 203.0.113.45 port 40001 ssh2
+Dec  8 03:10:10 srv-ubuntu sshd[9313]: Failed password for root from 203.0.113.45 port 40002 ssh2
+Dec  8 03:10:12 srv-ubuntu sshd[1614]: Failed password for root from 203.0.113.45 port 40003 ssh2
+Dec  8 03:10:13 srv-ubuntu sshd[8104]: Failed password for root from 203.0.113.45 port 40004 ssh2
+Dec  8 03:10:17 srv-ubuntu sshd[2144]: Failed password for root from 203.0.113.45 port 40005 ssh2
+Dec  8 03:10:19 srv-ubuntu sshd[2486]: Failed password for root from 203.0.113.45 port 40006 ssh2
+Dec  8 03:10:23 srv-ubuntu sshd[1968]: Failed password for root from 203.0.113.45 port 40007 ssh2
+Dec  8 03:10:24 srv-ubuntu sshd[4657]: Failed password for root from 203.0.113.45 port 40008 ssh2
+Dec  8 03:10:25 srv-ubuntu sshd[7499]: Failed password for root from 203.0.113.45 port 40009 ssh2
+Dec  8 03:10:26 srv-ubuntu sshd[4622]: Failed password for root from 203.0.113.45 port 40010 ssh2
+Dec  8 03:10:27 srv-ubuntu sshd[3181]: Failed password for root from 203.0.113.45 port 40011 ssh2
+Dec  8 03:10:30 srv-ubuntu sshd[7867]: Failed password for root from 203.0.113.45 port 40012 ssh2
+Dec  8 03:10:32 srv-ubuntu sshd[9858]: Failed password for root from 203.0.113.45 port 40013 ssh2
+Dec  8 03:10:33 srv-ubuntu sshd[6054]: Failed password for root from 203.0.113.45 port 40014 ssh2
+Dec  8 03:10:35 srv-ubuntu sshd[2688]: Failed password for root from 203.0.113.45 port 40015 ssh2
+Dec  8 03:10:37 srv-ubuntu sshd[7101]: Failed password for root from 203.0.113.45 port 40016 ssh2
+Dec  8 03:10:38 srv-ubuntu sshd[9974]: Failed password for root from 203.0.113.45 port 40017 ssh2
+Dec  8 03:10:39 srv-ubuntu sshd[1976]: Failed password for root from 203.0.113.45 port 40018 ssh2
+Dec  8 03:10:41 srv-ubuntu sshd[9133]: Failed password for root from 203.0.113.45 port 40019 ssh2
+Dec  8 03:10:45 srv-ubuntu sshd[6146]: Failed password for root from 203.0.113.45 port 40020 ssh2
+Dec  8 03:10:49 srv-ubuntu sshd[8424]: Failed password for root from 203.0.113.45 port 40021 ssh2
+Dec  8 03:10:52 srv-ubuntu sshd[5911]: Failed password for root from 203.0.113.45 port 40022 ssh2
+Dec  8 03:10:54 srv-ubuntu sshd[3945]: Failed password for root from 203.0.113.45 port 40023 ssh2
+Dec  8 03:10:56 srv-ubuntu sshd[2341]: Failed password for root from 203.0.113.45 port 40024 ssh2
+Dec  8 03:10:59 srv-ubuntu sshd[9604]: Failed password for root from 203.0.113.45 port 40025 ssh2
+Dec  8 03:11:03 srv-ubuntu sshd[6627]: Failed password for root from 203.0.113.45 port 40026 ssh2
+Dec  8 03:11:07 srv-ubuntu sshd[5717]: Failed password for root from 203.0.113.45 port 40027 ssh2
+Dec  8 03:11:08 srv-ubuntu sshd[2934]: Failed password for root from 203.0.113.45 port 40028 ssh2
+Dec  8 03:11:12 srv-ubuntu sshd[3702]: Failed password for root from 203.0.113.45 port 40029 ssh2
+Dec  8 03:11:15 srv-ubuntu sshd[3490]: Failed password for root from 203.0.113.45 port 40030 ssh2
+Dec  8 03:11:19 srv-ubuntu sshd[7909]: Failed password for root from 203.0.113.45 port 40031 ssh2
+Dec  8 03:11:20 srv-ubuntu sshd[2271]: Failed password for root from 203.0.113.45 port 40032 ssh2
+Dec  8 03:11:23 srv-ubuntu sshd[6572]: Failed password for root from 203.0.113.45 port 40033 ssh2
+Dec  8 03:11:26 srv-ubuntu sshd[9137]: Failed password for root from 203.0.113.45 port 40034 ssh2
+Dec  8 03:11:30 srv-ubuntu sshd[2126]: Failed password for root from 203.0.113.45 port 40035 ssh2
+Dec  8 03:11:31 srv-ubuntu sshd[5422]: Failed password for root from 203.0.113.45 port 40036 ssh2
+Dec  8 03:11:35 srv-ubuntu sshd[2064]: Failed password for root from 203.0.113.45 port 40037 ssh2
+Dec  8 03:11:36 srv-ubuntu sshd[6072]: Failed password for root from 203.0.113.45 port 40038 ssh2
+Dec  8 03:11:40 srv-ubuntu sshd[5662]: Failed password for root from 203.0.113.45 port 40039 ssh2
+Dec  8 03:11:44 srv-ubuntu sshd[6685]: Failed password for root from 203.0.113.45 port 40040 ssh2
+Dec  8 03:11:45 srv-ubuntu sshd[8564]: Failed password for root from 203.0.113.45 port 40041 ssh2
+Dec  8 03:11:48 srv-ubuntu sshd[3753]: Failed password for root from 203.0.113.45 port 40042 ssh2
+Dec  8 03:11:49 srv-ubuntu sshd[9088]: Failed password for root from 203.0.113.45 port 40043 ssh2
+Dec  8 03:11:50 srv-ubuntu sshd[4575]: Failed password for root from 203.0.113.45 port 40044 ssh2
+Dec  8 03:11:53 srv-ubuntu sshd[3119]: Failed password for root from 203.0.113.45 port 40045 ssh2
+Dec  8 03:11:55 srv-ubuntu sshd[7519]: Failed password for root from 203.0.113.45 port 40046 ssh2
+Dec  8 03:11:59 srv-ubuntu sshd[2320]: Invalid user admin from 198.51.100.7 port 59134
+Dec  8 03:12:01 srv-ubuntu sshd[7580]: Failed password for invalid user admin from 198.51.100.7 port 58359 ssh2
+Dec  8 03:12:04 srv-ubuntu sshd[8053]: Invalid user oracle from 198.51.100.7 port 53243
+Dec  8 03:12:07 srv-ubuntu sshd[6878]: Failed password for invalid user oracle from 198.51.100.7 port 57804 ssh2
+Dec  8 03:12:11 srv-ubuntu sshd[3472]: Invalid user test from 198.51.100.7 port 54780
+Dec  8 03:12:12 srv-ubuntu sshd[3478]: Failed password for invalid user test from 198.51.100.7 port 53887 ssh2
+Dec  8 03:12:14 srv-ubuntu sshd[1197]: Invalid user ubuntu from 198.51.100.7 port 54822
+Dec  8 03:12:18 srv-ubuntu sshd[5304]: Failed password for invalid user ubuntu from 198.51.100.7 port 53987 ssh2
+Dec  8 03:12:21 srv-ubuntu sshd[3386]: Invalid user pi from 198.51.100.7 port 51067
+Dec  8 03:12:25 srv-ubuntu sshd[7049]: Failed password for invalid user pi from 198.51.100.7 port 59758 ssh2
+Dec  8 03:12:28 srv-ubuntu sshd[9445]: Invalid user postgres from 198.51.100.7 port 53056
+Dec  8 03:12:29 srv-ubuntu sshd[7428]: Failed password for invalid user postgres from 198.51.100.7 port 58481 ssh2
+Dec  8 03:12:33 srv-ubuntu sshd[7536]: Failed password for marco from 192.168.1.20 port 52000 ssh2
+Dec  8 03:12:37 srv-ubuntu sshd[2696]: Failed password for marco from 192.168.1.20 port 52001 ssh2
+Dec  8 03:12:41 srv-ubuntu sshd[7560]: Failed password for marco from 192.168.1.20 port 52002 ssh2
+Dec  8 03:12:42 srv-ubuntu sshd[4122]: Failed password for deploy from 2001:db8::bad port 33000 ssh2
+Dec  8 03:12:43 srv-ubuntu sshd[4420]: Failed password for deploy from 2001:db8::bad port 33001 ssh2
+Dec  8 03:12:47 srv-ubuntu sshd[3659]: Failed password for deploy from 2001:db8::bad port 33002 ssh2
+Dec  8 03:12:48 srv-ubuntu sshd[6571]: Failed password for deploy from 2001:db8::bad port 33003 ssh2
+Dec  8 03:12:49 srv-ubuntu sshd[2677]: Failed password for deploy from 2001:db8::bad port 33004 ssh2
+Dec  8 03:12:50 srv-ubuntu sshd[3478]: Failed password for deploy from 2001:db8::bad port 33005 ssh2
+Dec  8 03:12:51 srv-ubuntu sshd[6957]: Failed password for deploy from 2001:db8::bad port 33006 ssh2
+Dec  8 03:12:52 srv-ubuntu sshd[2152]: Failed password for deploy from 2001:db8::bad port 33007 ssh2
+Dec  8 03:12:54 srv-ubuntu sshd[7164]: Failed password for deploy from 2001:db8::bad port 33008 ssh2
+Dec  8 03:12:56 srv-ubuntu sshd[5132]: Accepted password for deploy from 2001:db8::bad port 33100 ssh2
+Dec  8 03:12:59 srv-ubuntu sshd[6966]: Connection closed by authenticating user root 203.0.113.45 port 40100 [preauth]
