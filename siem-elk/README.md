@@ -1,12 +1,12 @@
 # SIEM centralizado con la pila ELK
 
-Recogida y análisis centralizado de eventos de seguridad: Elasticsearch 8 y Kibana en Ubuntu Server, Winlogbeat en los equipos Windows y rsyslog para los servidores Linux.
+Recogida y análisis centralizado de eventos de seguridad: Elasticsearch 8 (un solo nodo) y Kibana en Ubuntu Server, Winlogbeat en los equipos Windows y rsyslog para los servidores Linux.
 
 ## Arquitectura
 
 ```
 Windows (Winlogbeat) ─┐
-                      ├──► Elasticsearch 8 (TLS) ──► Kibana (dashboards y alertas)
+                      ├──► Elasticsearch 8, nodo único (TLS) ──► Kibana (dashboards y alertas)
 Linux (rsyslog) ──────┘
 ```
 
@@ -17,12 +17,26 @@ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearm
 echo "deb [signed-by=/usr/share/keyrings/elastic.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" \
   | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
 sudo apt update && sudo apt install elasticsearch kibana
+# Nodo único: en /etc/elasticsearch/elasticsearch.yml
+#   discovery.type: single-node
+#   (y comentar la línea cluster.initial_master_nodes que crea el instalador)
 sudo systemctl enable --now elasticsearch
 # Elasticsearch 8 genera TLS y la contraseña de 'elastic' durante la instalación.
 sudo /usr/share/elasticsearch/bin/elasticsearch-create-enrollment-token -s kibana
 sudo systemctl enable --now kibana
 
 curl --cacert /etc/elasticsearch/certs/http_ca.crt -u elastic https://localhost:9200/_cluster/health?pretty
+```
+
+Con un solo nodo las réplicas no se pueden asignar y el clúster se queda en `yellow`. Para que pase a `green` hay que poner las réplicas a 0 en los índices de los Beats:
+
+```bash
+curl --cacert /etc/elasticsearch/certs/http_ca.crt -u elastic -X PUT \
+  "https://localhost:9200/_index_template/sin-replicas" -H 'Content-Type: application/json' -d '{
+  "index_patterns": ["winlogbeat-*", "filebeat-*"],
+  "priority": 1,
+  "template": { "settings": { "number_of_replicas": 0 } }
+}'
 ```
 
 ## 2. Winlogbeat en los clientes Windows
